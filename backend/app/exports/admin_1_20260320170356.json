@@ -1,0 +1,86 @@
+{
+    "username": "admin",
+    "quiz_type_id": 1,
+    "submitted_at": "2026-03-20T17:03:56.786137",
+    "score": 3,
+    "total": 11,
+    "results": [
+        {
+            "question_id": 1,
+            "question": "What is the JavaScript method used to declare an integer-type variable?",
+            "selected_answer": "var, let",
+            "correct_answer": "var, let",
+            "is_correct": true
+        },
+        {
+            "question_id": 2,
+            "question": "How do you define an arrow function in JavaScript?",
+            "selected_answer": "function(parameters) { instructions }",
+            "correct_answer": "(parameters) => { instructions }",
+            "is_correct": false
+        },
+        {
+            "question_id": 3,
+            "question": "Which JavaScript library is used for global state management in React?",
+            "selected_answer": "jQuery",
+            "correct_answer": "Redux",
+            "is_correct": false
+        },
+        {
+            "question_id": 4,
+            "question": "In React, which lifecycle method is called after the initial render of the component?",
+            "selected_answer": "componentDidUpdate()",
+            "correct_answer": "componentDidMount()",
+            "is_correct": false
+        },
+        {
+            "question_id": 5,
+            "question": "What is the difference between a class component and a functional component in React?",
+            "selected_answer": "Class components have local state, whereas functional components do not have state.",
+            "correct_answer": "Class components have local state, whereas functional components do not have state.",
+            "is_correct": true
+        },
+        {
+            "question_id": 21,
+            "question": "What is the difference between 'let' and 'var' in JavaScript for declaring variables?",
+            "selected_answer": "No difference, they are interchangeable",
+            "correct_answer": "'let' is used to declare local variables, whereas 'var' declares global variables",
+            "is_correct": false
+        },
+        {
+            "question_id": 22,
+            "question": "How do you include a comment in your JavaScript code?",
+            "selected_answer": "# This is a comment",
+            "correct_answer": "// This is a comment",
+            "is_correct": false
+        },
+        {
+            "question_id": 23,
+            "question": "Which JavaScript method is used to add an element to the end of an array?",
+            "selected_answer": "extend()",
+            "correct_answer": "push()",
+            "is_correct": false
+        },
+        {
+            "question_id": 37,
+            "question": "What is the main purpose of React Server Components (RSC) introduced in React 19?",
+            "selected_answer": "Client-side state management",
+            "correct_answer": "Server-side rendering with zero client bundle impact",
+            "is_correct": false
+        },
+        {
+            "question_id": 40,
+            "question": "Which React hook was stabilized in React 19 for handling promises directly?",
+            "selected_answer": "useDeferredValue()",
+            "correct_answer": "use() hook",
+            "is_correct": false
+        },
+        {
+            "question_id": 41,
+            "question": "What does 'TypeScript 5.6' introduce for better inference in 2026?",
+            "selected_answer": "Improved const type parameters",
+            "correct_answer": "Improved const type parameters",
+            "is_correct": true
+        }
+    ]
+}
